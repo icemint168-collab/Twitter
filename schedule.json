@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "slots": [
     {
-      "time": "09:02",
-      "posted": true
-    },
-    {
-      "time": "10:39",
-      "posted": true
-    },
-    {
-      "time": "12:32",
+      "time": "08:44",
       "posted": false
     },
     {
-      "time": "14:42",
+      "time": "12:22",
       "posted": false
     },
     {
-      "time": "17:18",
+      "time": "14:18",
+      "posted": false
+    },
+    {
+      "time": "20:31",
+      "posted": false
+    },
+    {
+      "time": "22:14",
       "posted": false
     }
   ]
